@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinod Suthar - Video Editor</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #111;
+      color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    }
+    header h1 {
+      font-size: 40px;
+      margin: 10px 0;
+    }
+    header p {
+      font-size: 18px;
+      margin: 5px 0;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      border-bottom: 2px solid #ff4b2b;
+      display: inline-block;
+      padding-bottom: 5px;
+      margin-bottom: 20px;
+    }
+    .contact a {
+      color: #ff4b2b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .video-card {
+      background: #222;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      font-size: 14px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vinod Suthar</h1>
+    <p>Professional Video Editor (6+ Years Experience)</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hi, I’m <b>Vinod Suthar</b>, a passionate video editor with over 6 years of experience in editing <b>Shorts, Reels, YouTube videos</b> and all types of social media content. I focus on storytelling, creativity, and professional editing to bring ideas to life.</p>
+    <p><b>Date of Birth:</b> 20/02/1995</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <div class="contact">
+      <p><b>WhatsApp:</b> <a href="https://wa.me/917742538827">7742538827</a></p>
+      <p><b>Email:</b> <a href="mailto:vinodsutharreal@gmail.com">vinodsutharreal@gmail.com</a></p>
+      <p><b>Instagram:</b> <a href="https://instagram.com/vinodvideoeditor">@vinodvideoeditor</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>My Work</h2>
+    <div class="videos">
+      <!-- Yaha apne sample videos ke iframe ya thumbnails add kar dena -->
+      <div class="video-card">
+        <p>Sample Video 1</p>
+        <iframe width="100%" height="200" src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="video-card">
+        <p>Sample Video 2</p>
+        <iframe width="100%" height="200" src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Vinod Suthar | All Rights Reserved
+  </footer>
+</body>
+</html>
